@@ -94,6 +94,6 @@ namespace df{
          * 
          * @returns
          */
-        bool isSuccessful();        
+        bool isSuccessful() const;        
     };
 }

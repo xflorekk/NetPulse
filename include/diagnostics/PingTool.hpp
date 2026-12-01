@@ -1,5 +1,7 @@
 #pragma once
+
 #include <string>
+
 #include "DiagnosticTool.hpp"
 #include "DiagnosticResult.hpp"
 

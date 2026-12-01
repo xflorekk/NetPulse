@@ -16,6 +16,8 @@ namespace df {
         std::string type;
         std::string status;
         std::string lastCheck;
+
+        bool isIpValid(const std::string& getIpAddress) const;
     public:
         //Constructors
         /**
@@ -92,7 +94,10 @@ namespace df {
          * @brief Updates status and last check timestamp of the device.
          * 
          */
-        void updateStatus();
+        void updateStatus(
+            std::string status,
+            std::string lastCheck
+        );
 
         //Operators
         /**
@@ -103,14 +108,15 @@ namespace df {
          * @return True if the IPv4 addresses are the same,
          * otherwise false.
          */
-        bool operator==(NetworkDevice& other) const;
-        /* @brief Compares 2 devices by their IPv4 addresses.
+        bool operator==(const NetworkDevice& other) const;
+        /** 
+         * @brief Compares 2 devices by their IPv4 addresses.
          * 
          * @param other Device to compare with.
          * 
          * @return False if the IPv4 addresses are the same,
          * otherwise true.
          */
-        bool operator!=(NetworkDevice& other) const;
+        bool operator!=(const NetworkDevice& other) const;
     };
 }
