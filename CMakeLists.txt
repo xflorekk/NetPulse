@@ -13,6 +13,7 @@ add_library(netpulse_core
     src/diagnostics/DiagnosticTool.cpp
     src/diagnostics/PingTool.cpp
     src/diagnostics/TracerouteTool.cpp
+    src/diagnostics/IpConfigTool.cpp
 )
 
 target_include_directories(netpulse_core PUBLIC include)
@@ -43,6 +44,7 @@ if(BUILD_TESTING)
         tests/DiagnosticToolTest.cpp
         tests/PingToolTest.cpp
         tests/TracerouteToolTest.cpp
+        tests/IpConfigToolTest.cpp
     )
 
     target_link_libraries(netpulse_tests
